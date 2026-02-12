@@ -15,11 +15,11 @@ app.use((req, res, next) => {
 
 // База данных товаров
 let products = [
-    { id: 1, name: 'Смартфон XYZ Pro', price: 79990 },
-    { id: 2, name: 'Ноутбук UltraBook 15', price: 124990 },
-    { id: 3, name: 'Наушники AirSound 3', price: 12990 },
-    { id: 4, name: 'Планшет TabMax 10', price: 45990 },
-    { id: 5, name: 'Умные часы WatchFit', price: 19990 }
+    { id: 1, name: 'Смартфон Apple iPhone 17 Pro Max', price: 79990 },
+    { id: 2, name: 'Ноутбук Apple MacBook Air', price: 124990 },
+    { id: 3, name: 'Наушники Apple AirPods 3', price: 12990 },
+    { id: 4, name: 'Планшет Apple iPad', price: 45990 },
+    { id: 5, name: 'Умные часы AppleWatch', price: 19990 }
 ];
 
 // CRUD операции

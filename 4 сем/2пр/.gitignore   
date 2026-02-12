@@ -1,0 +1,16 @@
+node_modules/
+
+# Файлы macOS
+.DS_Store
+
+# Переменные окружения 
+.env
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Временные файлы
+*.tmp
+*.temp
