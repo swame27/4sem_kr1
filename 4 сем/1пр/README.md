@@ -27,14 +27,5 @@ SASS (SCSS) / LESS (нужное подчеркнуть)
 - `.product-card` и его элементы (__image, __content, __title, __description, __price, __btn)
 - Использование `&` для псевдоклассов и модификаторов
 
-## Структура проекта
-├── index.html # HTML-разметка карточки товара
-├── styles/
-│ ├── main.scss # Исходный файл стилей (SASS)
-│ └── main.css # Скомпилированный CSS
-├── images/
-│ └── product.jpg # Изображение товара
-└── README.md # Описание проекта
-
 ## Ссылка на репозиторий
 https://github.com/swame27/4sem_kr1
