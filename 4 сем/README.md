@@ -36,11 +36,5 @@ SASS (SCSS) / LESS (нужное подчеркнуть)
 │ └── product.jpg # Изображение товара
 └── README.md # Описание проекта
 
-
-## Инструкция по запуску
-1. Установить SASS: `npm install -g sass`
-2. Скомпилировать стили: `sass styles/main.scss styles/main.css`
-3. Открыть `index.html` в браузере
-
 ## Ссылка на репозиторий
-[Вставить ссылку на ваш GitHub/GitLab репозиторий]
+https://github.com/swame27/4sem_kr1
